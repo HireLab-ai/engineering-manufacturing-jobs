@@ -1,0 +1,9 @@
+# Full-time roles
+
+408 matching roles in the 2026-12-22T19:07:21.262Z snapshot.
+
+[Repository overview](../../README.md)
+
+- [Page 1](page-1.md)
+- [Page 2](page-2.md)
+- [Page 3](page-3.md)
