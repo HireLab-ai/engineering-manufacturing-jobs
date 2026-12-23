@@ -4,7 +4,7 @@ Global internships and full-time roles at every seniority level, collected by Hi
 
 [Browse jobs on HireLab](https://hirelab.ai/jobs?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=engineering-manufacturing-jobs-jobs) · [Check your resume](https://hirelab.ai/ats-resume-checker?utm_source=github&utm_medium=community&utm_campaign=public-job-repos&utm_content=engineering-manufacturing-jobs-ats-checker)
 
-Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 13 internships and 408 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
+Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 13 internships and 404 full-time roles matched this field and the last 30 days of source publication dates. This is a snapshot, and listings can close afterward.
 
 [All internships](lists/internships/README.md) · [All full-time roles](lists/full-time/README.md) · [CSV](jobs.csv) · [JSON](jobs.json) · [Method](METHOD.md)
 
@@ -41,7 +41,6 @@ Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 13 internshi
 | Hilton Mechanical Contractors | TIG Pipe Welder &#40;GTAW&#41; | Alpharetta, GA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/CCC29BC4AB>) |
 | Hilton Mechanical Contractors | Pipe Welder | Acworth, GA, US; Alpharetta, GA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/55FD610831>) |
 | Fuse Energy | Civil Structural Engineer - Infrastructure | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F8E71ACE81>) |
-| EnerMech | Mechanical Engineer | Mumbai, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D16898E518>) |
 | Acorn Product Development, Inc&#46; | Mechanical Engineer | Milpitas, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/FAD9881ADA>) |
 | Acorn Product Development, Inc&#46; | Senior Mechanical Engineer | Milpitas, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2EB5D05982>) |
 | Dawn Aerospace | Senior Mechanical Engineer | Christchurch, Canterbury Region, NZ | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/4AECD44760>) |
@@ -50,6 +49,7 @@ Snapshot: **2026-12-22T19:07:21.262Z**. Source scope: **workable**. 13 internshi
 | OHM Advisors | Principal - Senior Civil Engineer | Cleveland, OH, US; Pittsburgh, PA, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/7805AB98E2>) |
 | Cascade Engineering Technologies | CNC Machinist Aerospace Manufacturing- Weekend Swing | Canby, OR, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/685FF0CCCA>) |
 | Cascade Engineering Technologies | CNC Machinist Aerospace Manufacturing- Weekend Day | Canby, OR, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/143C30952B>) |
+| Cascade Engineering Technologies | CNC Machinist Aerospace Manufacturing- Swing Shift | Canby, OR, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/1F3A7810EF>) |
 
 ## Follow updates
 

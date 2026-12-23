@@ -6,10 +6,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| OmniOn Power Inc&#46; | Senior Power Electronics Engineer - Hardware Design | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/15F682733F>) |
-| OmniOn Power Inc&#46; | Lead Power Electronics Engineer - Hardware Design | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/DEF90F67A3>) |
-| OmniOn Power Inc&#46; | Lead Power Electronics Engineer - Bus Conversion &amp; Power Architectures | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/61DB8C4E38>) |
-| OmniOn Power Inc&#46; | Senior Mechanical Engineer - Power Electronics | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/9B33051258>) |
 | OmniOn Power Inc&#46; | Senior Mechanical Engineer | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/279272C70C>) |
 | Shively Diversified Management Services | Engineer- Manufacturing/Tooling | Romulus, MI, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/BADE2952C2>) |
 | Laborup | CNC Machinist | Walnut, CA, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/F17D6ABA65>) |
@@ -206,3 +202,7 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Asso&#46;subsea | Production Engineer | Eleusis, Attica, GR | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/C9C6086AF6>) |
 | Harris American | CNC Machinist | Cordele, GA, US | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/EB0F9A1E18>) |
 | Shively Diversified Management Services | CNC Machinist | Chesaning, MI, US | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/D6177F345D>) |
+| Hire Resolve&#46;com | Civil Engineering Branch Manager | Hillsborough, NJ, US | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/DFD67ADF96>) |
+| Hire Resolve&#46;com | Welder &#40;MIG / TIG / Pipe - Multiple Experience Levels&#41; | La Porte, IN, US; Michigan City, IN, US; Portage, IN, US; South Bend, IN, US; St&#46; Joseph, MI, US; Valparaiso, IN, US | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/2EE696EE3F>) |
+| VDL Enabling Technologies Group &#40;Singapore&#41; | Supplier Quality Engineer | Singapore, SG | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/6E51C826C0>) |
+| VDL Enabling Technologies Group &#40;Singapore&#41; | Customer Quality Engineer | Singapore, SG | onsite | 2026-11-23 | [Apply](<https://apply.workable.com/j/B6670EDEE4>) |

@@ -17,7 +17,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Hilton Mechanical Contractors | TIG Pipe Welder &#40;GTAW&#41; | Alpharetta, GA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/CCC29BC4AB>) |
 | Hilton Mechanical Contractors | Pipe Welder | Acworth, GA, US; Alpharetta, GA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/55FD610831>) |
 | Fuse Energy | Civil Structural Engineer - Infrastructure | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F8E71ACE81>) |
-| EnerMech | Mechanical Engineer | Mumbai, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D16898E518>) |
 | Acorn Product Development, Inc&#46; | Mechanical Engineer | Milpitas, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/FAD9881ADA>) |
 | Acorn Product Development, Inc&#46; | Senior Mechanical Engineer | Milpitas, CA, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/2EB5D05982>) |
 | Dawn Aerospace | Senior Mechanical Engineer | Christchurch, Canterbury Region, NZ | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/4AECD44760>) |
@@ -43,12 +42,10 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Brannon Steel | Radial Drill Operator/Machinist | Brampton, ON, CA | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/231FE271C3>) |
 | OHM Advisors | Electrical Engineer | Detroit, MI, US; Hancock, MI, US; Livonia, MI, US; Midland, MI, US; St&#46; Petersburg, FL, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E819D63C86>) |
 | Empatica | Mechanical Engineer | Milan, Metropolitan City of Milan, IT | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/D5BCB27323>) |
-| Weekday AI | Test Equipment Hardware Engineer | Bengaluru, KA, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/C14AB40F69>) |
 | Thorlabs | CNC Operator Screw Machine 2nd Shift | Newton, NJ, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/884189F125>) |
 | Royal Electric | Journeyman Electrician - Building Group/DFW | Dallas, TX, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/1D11A57132>) |
 | Fuse Energy | Supplier Quality Engineer | Remote, CN | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/AACF0C13A8>) |
 | Ethos | Senior Machinist | Salisbury, NC, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/C89C329248>) |
-| Babcock Power APAC Pvt&#46; Ltd&#46; | Quality Engineer | Chennai, TN, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E9EC85840E>) |
 | Eriez | Process Engineer/Metallurgist | Welshpool, WA, AU | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/9690E65C1A>) |
 | Babcock Power Services | Sr&#46; Electrical Engineer | Marlborough, MA, US | onsite | 2026-12-20 | [Apply](<https://apply.workable.com/j/5933D75DED>) |
 | TAWANTECH | Senior Business Process Engineer - Airline Loyalty Programme | Riyadh, Riyadh Province, SA | onsite | 2026-12-20 | [Apply](<https://apply.workable.com/j/7CFDEE4BB2>) |
@@ -131,7 +128,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | PGTEK | Data Center Hardware Engineer - Phoenix, AZ | Phoenix, AZ, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/A9F74F00E6>) |
 | KPI Solutions | Electrical Engineer III | Remote, Cincinnati, OH, US | remote | 2026-12-15 | [Apply](<https://apply.workable.com/j/3A9A6FB53C>) |
 | LaBella Associates | Senior Environmental Engineer | Buffalo, NY, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/3C9F1E0754>) |
-| Maxwell Energy System Pvt Ltd | Lead Mechanical Engineer | Bengaluru, KA, IN | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/9AD1BE0BDA>) |
 | Waldemar S&#46; Nelson | Civil Structural Engineer | New Orleans, LA, US | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/D55A551AD9>) |
 | AGT Group | Site Civil Engineer | Thessaloniki, Central Macedonia, GR | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/47D7098303>) |
 | Catalyst Metals | Underground Electrician &#124; 8:6/7:7 FIFO from Perth &#124; Gold Mining &#124; Full-Time | Perth, WA, AU | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/E59244EB50>) |
@@ -206,3 +202,7 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | ΟΜΙΛΟΣ ΓΕΚ ΤΕΡΝΑ / GEK TERNA GROUP | Senior Electrical Engineer | Athens, Attica, GR | onsite | 2026-12-10 | [Apply](<https://apply.workable.com/j/13DC963AE7>) |
 | CADDi | Lead Deployment Partner &#40;Manufacturing AI Data Platform&#41; - Bangkok | Bangkok, TH | onsite | 2026-12-10 | [Apply](<https://apply.workable.com/j/08F4C073B0>) |
 | STIIIZY | Manufacturing Associate | Lake Orion, Orion Township, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/37F13C61E5>) |
+| OmniOn Power Inc&#46; | Senior Power Electronics Engineer - Hardware Design | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/15F682733F>) |
+| OmniOn Power Inc&#46; | Lead Power Electronics Engineer - Hardware Design | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/DEF90F67A3>) |
+| OmniOn Power Inc&#46; | Lead Power Electronics Engineer - Bus Conversion &amp; Power Architectures | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/61DB8C4E38>) |
+| OmniOn Power Inc&#46; | Senior Mechanical Engineer - Power Electronics | Plano, TX, US | onsite | 2026-12-09 | [Apply](<https://apply.workable.com/j/9B33051258>) |
